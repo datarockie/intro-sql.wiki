@@ -11,7 +11,7 @@ Wiki นี้แอดสร้างขึ้นมาเพื่อสอน
 
 ### วิธีใช้งาน DB Browser
 
-* เปิดโปรแกรม DB Browser คลิกที่ไอคอน `Open Database` เลือกไฟล์ chinook.db แล้วคลิก OK
+* เปิดโปรแกรม DB Browser คลิกที่ไอคอน `Open Database` เลือกไฟล์ chinook.db แล้วคลิก `Open`
 
 ```SQL
 SELECT * FROM customers;
