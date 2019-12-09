@@ -1,4 +1,0 @@
-
-```sql
-SELECT * FROM customers;
-```
