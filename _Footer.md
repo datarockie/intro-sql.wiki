@@ -1,4 +1,4 @@
-### Have questions, let me know 
+### มีคำถามติดต่อเราได้ทางช่องทางเหล่านี้ :D
 
 ✉️ toy@datarockie.com
 
